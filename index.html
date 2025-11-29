@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+    /* ====== GLOBAL STYLE ====== */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #6e8efb, #a777e3);
+        padding: 30px;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    /* ====== FORM WRAPPER ====== */
+    .container {
+        width: 90%;
+        max-width: 750px;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        animation: fadeIn 1s ease;
+    }
+
+    /* Animation for smooth entry */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== HEADING ====== */
+    h2 {
+        text-align: center;
+        color: #fff;
+        font-size: 28px;
+        margin-bottom: 20px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    /* ====== FORM ROWS ====== */
+    .row {
+        display: flex;
+        margin-bottom: 15px;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .row label {
+        width: 35%;
+        font-size: 15px;
+        color: #fdfdfd;
+        font-weight: 600;
+        text-shadow: 0 1px 5px rgba(0,0,0,0.2);
+    }
+
+    .input-box {
+        width: 65%;
+        position: relative;
+    }
+
+    .input-box i {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #777;
+    }
+
+    /* ====== INPUT FIELDS ====== */
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px 40px;
+        font-size: 15px;
+        border: none;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.85);
+        outline: none;
+        transition: 0.3s ease;
+    }
+
+    textarea {
+        height: 90px;
+        padding-top: 12px;
+        resize: none;
+    }
+
+    /* Input Glow on Focus */
+    input:focus,
+    textarea:focus,
+    select:focus {
+        box-shadow: 0 0 10px #fff;
+        background: #ffffff;
+        transform: scale(1.02);
+    }
+
+    /* ====== RADIO BUTTONS ====== */
+    .row input[type="radio"] {
+        margin-right: 6px;
+        transform: scale(1.2);
+        cursor: pointer;
+    }
+
+    /* ====== BUTTONS ====== */
+    .btn {
+        margin-top: 15px;
+        padding: 10px 32px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: #222;
+        font-weight: 700;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .btn:active {
+        transform: scale(0.98);
+    }
+
+    /* Place buttons inline */
+    .btn + .btn {
+        margin-left: 10px;
+        background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    }
+
+    /* ====== MOBILE RESPONSIVE ====== */
+    @media (max-width: 600px) {
+        .row {
+            flex-direction: column;
+            align-items: start;
+        }
+        .row label {
+            width: 100%;
+            margin-bottom: 5px;
+        }
+        .input-box {
+            width: 100%;
+        }
+        h2 {
+            font-size: 24px;
+        }
+    }
+</style>
+
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Sachin Computer Classes</h2>
+
+        <div class="row">
+            <label>First Name</label>
+            <div class="input-box">
+                <i class="fa fa-user"></i>
+                <input type="text" placeholder="First Name">
+            </div>
+        </div>
+
+        <div class="row">
+            <label>Last Name</label>
+            <div class="input-box">
+                <i class="fa fa-user"></i>
+                <input type="text" placeholder="Last Name">
+            </div>
+        </div>
+
+        <div class="row">
+            <label>E-Mail</label>
+            <div class="input-box">
+                <i class="fa fa-envelope"></i>
+                <input type="email" placeholder="E-Mail Address" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <label>Phone #</label>
+            <div class="input-box">
+                <i class="fa fa-phone"></i>
+                <input type="text" placeholder="(845)555-1212" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <label>Address</label>
+            <div class="input-box">
+                <i class="fa fa-home"></i>
+                <input type="text" placeholder="Address" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <label>City</label>
+            <div class="input-box">
+                <i class="fa fa-home"></i>
+                <input type="text" placeholder="City">
+            </div>
+        </div>
+
+        <div class="row">
+            <label>State</label>
+            <div class="input-box">
+                <i class="fa fa-list"></i>
+                <select>
+                    <option>Please select your state</option>
+                    <option>Delhi</option>
+                    <option>Mumbai</option>
+                    <option>UP</option>
+                    <option>Bihar</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <label>PinCode</label>
+            <div class="input-box">
+                <i class="fa fa-home"></i>
+                <input type="text" placeholder="PinCode">
+            </div>
+        </div>
+
+        <div class="row">
+            <label>Website or domain name</label>
+            <div class="input-box">
+                <i class="fa fa-globe"></i>
+                <input type="text" placeholder="Website or domain name">
+            </div>
+        </div>
+
+        <div class="row">
+            <label> Select Your Gender</label>
+            <div>
+                <input type="radio" name="Female"> Female &nbsp;&nbsp;
+                <input type="radio" name="Male"> Male
+            </div>
+        </div>
+
+        <div class="row">
+            <label>Project Description</label>
+            <div class="input-box">
+                <i class="fa fa-edit"></i>
+                <textarea placeholder="Project Description"></textarea>
+            </div>
+        </div>
+
+        <button class="btn">Send <i class="fa fa-paper-plane"></i></button>
+        <button class="btn">Reset <i class="fa fa-paper-plane"></i></button>
+    </div>
+
+</body>
+
+</html>
